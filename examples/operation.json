@@ -1,0 +1,10 @@
+{
+  "command": "expire_intake_source",
+  "payload": {
+    "id": "IS-601",
+    "revision": 1,
+    "expiry": 90,
+    "note": "Handoff form reached its expiry"
+  },
+  "expected_generation": 1
+}
